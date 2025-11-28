@@ -1,0 +1,50 @@
+# 源代码
+src/
+*.ts
+!*.d.ts
+tsconfig.json
+
+# 测试文件
+test/
+tests/
+**/*.test.ts
+**/*.spec.ts
+*.test.js
+*.spec.js
+
+# 开发文件
+.vscode/
+.idea/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# 环境文件
+.env
+.env.local
+.env.*.local
+
+# 依赖
+node_modules/
+
+# 构建缓存
+.tsbuildinfo
+*.tsbuildinfo
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# 其他
+*.map
+coverage/
+.nyc_output/
+.DS_Store
+Thumbs.db

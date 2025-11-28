@@ -1,0 +1,76 @@
+{
+  "name": "@lucianaib/word-cloud-mcp",
+  "version": "3.0.0",
+  "description": "一个专注于从文档内容制作词云图的 MCP 工具，支持 PDF、Word、TXT、MD 等多种格式的智能文字提取，具备优化的螺旋布局算法和多种输出格式",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "word-cloud-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "word-cloud",
+    "wordcloud",
+    "mcp",
+    "model-context-protocol",
+    "text-extraction",
+    "visualization",
+    "pdf",
+    "word",
+    "document-processing",
+    "chinese-segmentation",
+    "spiral-layout",
+    "svg-generation",
+    "png",
+    "image-generation",
+    "text-analysis"
+  ],
+  "author": "lucianaib",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lfrbmw/word-cloud-mcp.git"
+  },
+  "homepage": "https://github.com/lfrbmw/word-cloud-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/lfrbmw/word-cloud-mcp/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "fs-extra": "^11.2.0",
+    "mammoth": "^1.6.0",
+    "pdf-parse": "^1.1.1"
+  },
+  "optionalDependencies": {
+    "@types/sharp": "^0.31.1",
+    "canvas": "^3.1.2",
+    "sharp": "^0.34.3"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/jest": "^29.0.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.0.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
